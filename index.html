@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+
+    <title>Voidline Street-Wear</title>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div class="">
+   <header class="grid grid-cols-[auto_44px_44px] p-2 gap-2 border-b">
+    <img src="images/voidline-logo.svg" alt="Voidline Logo" width="80" height="45">
+    <a class="w-11 h-11 flex justify-around" href="#"><img class="w-4" src="images/person-circle.svg"></a>
+    <a class="w-11 h-11 flex justify-around" href="#"><img class="w-4" src="images/bag.svg"></a>
+   </header>
+    <nav class="bg-gray-200">
+<ul class="flex flex-col sm:flex-row sm:border-b">
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white text-red-700 ">Home</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white">Shop</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white ">Cart</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white">Profile</a>
+</li>
+</ul>
+    </nav>
+    <main class="flex-grow  mx-auto ">
+<picture class="relative w-full">
+  <img src="images/voidline-hero.webp" alt="hero" class="w-screen h-auto">
+
+  <a href="#"
+     class="absolute bottom-4 right-4  bg-black/70 text-white px-4 py-2 rounded-md text-lg font-semibold hover:bg-black transition">
+    Shop All
+  </a>
+</picture>
+
+<h2 class="text-2xl text-red-700 px-2 font-semibold py-5">Home</h2>
+
+
+<section class="cards">
+<div>
+  <img src="images/mens-card.webp">
+  <span>Men</span>
+  <a>
+Shop Now
+  </a>
+</div>
+
+
+<div>
+  <img src="images/womens-card.webp">
+  <span>Women</span>
+  <a>
+Shop Now
+  </a>
+</div>
+
+
+<div>
+  <img src="images/kids-card.webp">
+  <span>Kids</span>
+  <a>
+Shop Now
+  </a>
+</div>
+
+
+<div>
+  <img src="images/shoes-card.webp">
+  <span>Shoes</span>
+  <a>
+Shop Now
+  </a>
+</div>
+</section>
+
+        
+    </main>
+    </div>
+    <footer class="bg-black text-white text-center p-2 mt-auto">©<span id="year"></span> Alan Martinez-Diaz • DWDD 2620</footer>
+  </body>
+  <script>
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</html>
